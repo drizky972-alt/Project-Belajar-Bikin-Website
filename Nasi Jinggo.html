@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nasi Jinggo Bali — Kenthir</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f3;
+            color: #333;
+        }
+
+        /* NAVBAR */
+        nav {
+            background-color: #9caf88; /* Sage green */
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: white;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav a {
+            color: white;
+            margin-left: 20px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            text-align: center;
+            padding: 60px 20px;
+            background: #c7d6bf;
+        }
+
+        .hero h1 {
+            font-size: 38px;
+            margin-bottom: 10px;
+            color: #2b3d2b;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 30px;
+            color: #3c4a3e;
+        }
+
+        .btn-wa {
+            background-color: #25d366;
+            padding: 12px 25px;
+            color: white;
+            border-radius: 8px;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        /* CAROUSEL */
+        .carousel {
+            width: 100%;
+            max-width: 600px;
+            margin: 40px auto;
+            overflow: hidden;
+            border-radius: 15px;
+        }
+
+        .carousel img {
+            width: 100%;
+            display: none;
+        }
+
+        .carousel img.active {
+            display: block;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #9caf88;
+            color: white;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <div style="font-size: 22px; font-weight: bold;">Nasi Jinggo Wong Kenthir</div>
+        <div>
+            <a href="#menu">Menu</a>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <h1>Nasi Jinggo khas Bali — Murah, Pedas, dan Nikmat!</h1>
+        <p>Hanya Rp 5.000 per porsi • Cocok buat anak kos!</p>
+        
+        <a 
+            class="btn-wa" 
+            href="https://wa.me/6289635338555?text=Oi%20naskleng%2C%20kengken%20carane%20order%20nasi%20jinggo%20cai%3F"
+        >
+            Order via WhatsApp
+        </a>
+    </section>
+
+    <!-- CAROUSEL -->
+    <section id="menu">
+        <h2 style="text-align:center; color:#2b3d2b;">Foto Menu</h2>
+        <div class="carousel">
+            <img src="img/jinggo1.jpg" class="active" alt="Nasi Jinggo 1">
+            <img src="img/jinggo2.jpg" alt="Nasi Jinggo 2">
+            <img src="img/jinggo3.jpg" alt="Nasi Jinggo 3">
+        </div>
+    </section>
+
+    <!-- ORDER -->
+    <section id="order" style="text-align:center; padding:40px 20px;">
+        <h2 style="color:#2b3d2b;">Pesan Sekarang</h2>
+        <p>Langsung klik tombol di bawah untuk order.</p>
+
+        <a 
+            class="btn-wa" 
+            href="https://wa.me/6289635338555?text=Oi%20naskleng%2C%20kengken%20carane%20order%20nasi%20jinggo%20cai%3F"
+        >
+            Chat WhatsApp
+        </a>
+    </section>
+
+    <footer>
+        © 2025 Dimas Rizky Pratama — All rights reserved
+    </footer>
+
+    <!-- JAVASCRIPT UNTUK CAROUSEL -->
+    <script>
+        let index = 0;
+        const images = document.querySelectorAll(".carousel img");
+
+        function showNextImage() {
+            images[index].classList.remove("active");
+            index = (index + 1) % images.length;
+            images[index].classList.add("active");
+        }
+
+        setInterval(showNextImage, 2500); // ganti foto tiap 2.5 detik
+    </script>
+
+</body>
+</html>
